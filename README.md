@@ -1,16 +1,22 @@
-## Hi there 👋
 
-<!--
-**marigarousi892-arch/marigarousi892-arch** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi there, I'm Mari 👋
 
-Here are some ideas to get you started:
+🎓 Master's Student in Artificial Intelligence
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+💻 Computer Engineering Graduate
+
+🌱 Currently learning Python, Machine Learning and Deep Learning.
+
+🔭 Interested in Computer Vision and Medical Image Processing.
+
+### 🛠️ Languages and Tools
+- Python
+- HTML
+- Git & GitHub
+- VS Code
+
+### 📂 My Projects
+- Simple Calculator (Python)
+
+### 📫 Connect with me
+GitHub: [Marigarousi892-arch](https://github.com/Marigarousi892-arch)
